@@ -1,0 +1,13 @@
+name = "Mob Explosion Griefing Gamerule"
+filename = "mob_explosion_griefing-2.1.2+26.1-26.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/l9H9JPmo/versions/jmz3ZO8r/mob_explosion_griefing-2.1.2%2B26.1-26.3.jar"
+hash-format = "sha512"
+hash = "9ad1735c629be80b7ea5240a9c51de8c2f706346f495f5a224f249a76508dc419dc1ba4eeebea6ae36a57684e956136f948f90c843d3614869b566969e19d9a5"
+
+[update]
+[update.modrinth]
+mod-id = "l9H9JPmo"
+version = "jmz3ZO8r"

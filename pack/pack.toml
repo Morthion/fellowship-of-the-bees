@@ -1,0 +1,13 @@
+name = "Fellowship of the Bees"
+author = "Fellowship of the Bees"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "60f644f1ae0cd451b2ef2860f11760f0b9e74130144e15e5b684b31c43c46344"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

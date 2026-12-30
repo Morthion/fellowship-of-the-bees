@@ -1,0 +1,13 @@
+name = "Collective"
+filename = "collective-26.3.0-9.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/vOe2Gl5B/collective-26.3.0-9.10.jar"
+hash-format = "sha512"
+hash = "733c55c2d6f58c9c1cd3e59d936ffd760941c02367f667bf4819809933b35a4fb7d0c5689b5a0841157edb77b5f77f9e8efdafb478e1217edc89650775d65ff0"
+
+[update]
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "vOe2Gl5B"

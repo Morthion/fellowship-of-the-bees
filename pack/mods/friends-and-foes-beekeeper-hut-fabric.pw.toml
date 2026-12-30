@@ -1,0 +1,13 @@
+name = "Friends&Foes - Beekeeper Hut (Fabric/Quilt)"
+filename = "beekeeperhut-fabric-3.0.5+mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kt4RVKEd/versions/KTSoPYSS/beekeeperhut-fabric-3.0.5%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "dcaf687d0de8c3fb1779f0fa439ff212f5cb746ea1d9c34908dc08cb6c4f95d81a23e8116dad96a12916b4e125fe0f4fe7a761215ff0e899035b59a857773bfd"
+
+[update]
+[update.modrinth]
+mod-id = "Kt4RVKEd"
+version = "KTSoPYSS"

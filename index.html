@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fellowship of the Bees</title>
+<style>
+  :root { color-scheme: light dark; --line: #8886; --accent: #2f7d32; }
+  body { font: 17px/1.55 system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem; }
+  h1 { font-size: 1.7rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+  li { margin: .5rem 0; }
+  .link { display: flex; gap: .5rem; flex-wrap: wrap; }
+  .link input { flex: 1 1 16rem; min-width: 0; font: 15px ui-monospace, monospace; padding: .6rem; border: 1px solid var(--line); border-radius: 6px; }
+  button { font: inherit; padding: .5rem 1rem; border: 0; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Fellowship of the Bees</h1>
+<p>Our Minecraft server. Set this up once. After that, your mods update by themselves every time you launch.</p>
+<h2>1. Install Prism Launcher</h2>
+<ul>
+  <li><strong>Linux Mint or SteamOS:</strong> get it from <a href="https://flathub.org/apps/org.prismlauncher.PrismLauncher">Flathub</a>. On SteamOS, use Discover in Desktop Mode.</li>
+  <li><strong>Windows or Mac:</strong> get it from <a href="https://prismlauncher.org/download/">prismlauncher.org</a>.</li>
+</ul>
+<p>Open it and sign in with the Microsoft account that owns Minecraft Java Edition.</p>
+<h2>2. Import the server's instance</h2>
+<p>In Prism, click <strong>Add Instance</strong>, then <strong>Import</strong>, and paste this link:</p>
+<div class="link">
+  <input id="url" aria-label="Import link" readonly value="https://morthion.github.io/fellowship-of-the-bees/FellowshipOfTheBees.zip">
+  <button type="button" id="copy">Copy</button>
+</div>
+<p>Name it "Fellowship of the Bees" and click <strong>OK</strong>. It stays separate from any other instances you have.</p>
+<h2>3. Play</h2>
+<p>Select it and click <strong>Launch</strong>. The first launch takes a few minutes while the mods download.</p>
+<p>The server address is coming soon.</p>
+<p>The server has a whitelist, so send your Minecraft username to whoever invited you.</p>
+<script>
+  const url = document.getElementById("url"), copy = document.getElementById("copy");
+  copy.addEventListener("click", async () => {
+    url.select();
+    try { await navigator.clipboard.writeText(url.value); } catch { document.execCommand("copy"); }
+    copy.textContent = "Copied";
+  });
+</script>
+</body>
+</html>
